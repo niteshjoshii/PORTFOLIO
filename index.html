@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nitesh Joshi | Data Analyst & Power BI Dashboard Specialist</title>
+    <meta name="description" content="Portfolio of Nitesh Joshi - Data Analyst, Power BI Dashboard Specialist & Business Intelligence Consultant. Turning complex data into actionable business insights.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-brand">
+                <span class="brand-accent">N</span>ITESH <span class="brand-highlight">JOSHI</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#about" class="nav-item">About</a>
+                <a href="#services" class="nav-item">Services</a>
+                <a href="#projects" class="nav-item">Case Studies</a>
+                <a href="#certifications" class="nav-item">Certifications</a>
+                <a href="#skills" class="nav-item">Skills</a>
+                <a href="#process" class="nav-item">Process</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="#contact" class="btn btn-primary btn-glow">Book Consultation</a>
+            </div>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge-pill">
+                    <span class="pulse-dot"></span> Available for BI & Analytics Consulting
+                </div>
+                <h1 class="hero-title">
+                    Turning Messy Data Into <span class="text-gradient">Actionable Decisions</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    Data Analyst | Power BI Dashboard Specialist | Business Intelligence Consultant
+                </h2>
+                <p class="hero-desc">
+                    I help businesses turn raw, complex data into interactive, executive-ready dashboards that improve decision-making, eliminate operational inefficiencies, and unlock profitable growth opportunities.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary btn-lg btn-glow">
+                        <i class="fa-solid fa-chart-pie"></i> View Projects
+                    </a>
+                    <a href="#contact" class="btn btn-secondary btn-lg">
+                        <i class="fa-regular fa-calendar-check"></i> Book Free Consultation
+                    </a>
+                </div>
+
+                <!-- Quick Stats Badge Bar -->
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">8+</span>
+                        <span class="stat-label">Featured Case Studies</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">9</span>
+                        <span class="stat-label">Verified Certifications</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">Client-Ready Dashboards</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <!-- Circular Portrait Image (No White Space) -->
+                <div class="hero-image-wrapper hero-profile-circle">
+                    <img src="assets/nitesh_profile.png" alt="Nitesh Joshi Profile" class="hero-img">
+                    <div class="hero-image-glow"></div>
+                </div>
+                <!-- Floating Glass Cards -->
+                <div class="glass-float float-card-1">
+                    <i class="fa-solid fa-chart-line accent-icon"></i>
+                    <div>
+                        <h4>Power BI Specialist</h4>
+                        <p>Interactive Storytelling</p>
+                    </div>
+                </div>
+                <div class="glass-float float-card-2">
+                    <i class="fa-solid fa-database accent-icon-green"></i>
+                    <div>
+                        <h4>SQL & Python</h4>
+                        <p>Querying & Data Cleaning</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By / Brand Logos Bar -->
+    <section class="trusted-section">
+        <div class="section-container">
+            <p class="trusted-title">CERTIFIED & TRAINED WITH TOP INSTITUTIONS</p>
+            <div class="trusted-grid">
+                <div class="brand-chip"><i class="fa-brands fa-microsoft"></i> Microsoft</div>
+                <div class="brand-chip"><i class="fa-solid fa-building-columns"></i> Deloitte</div>
+                <div class="brand-chip"><i class="fa-solid fa-award"></i> Tata Analytics</div>
+                <div class="brand-chip"><i class="fa-solid fa-chart-simple"></i> Quantium</div>
+                <div class="brand-chip"><i class="fa-solid fa-robot"></i> be10x AI</div>
+                <div class="brand-chip"><i class="fa-solid fa-database"></i> HackerRank SQL</div>
+                <div class="brand-chip"><i class="fa-solid fa-graduation-cap"></i> Udemy</div>
+                <div class="brand-chip"><i class="fa-solid fa-certificate"></i> Alison</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about-section" id="about">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-image-col">
+                    <!-- Circular Portrait Image in About Me -->
+                    <div class="about-card-frame about-profile-circle">
+                        <img src="assets/nitesh_profile.png" alt="Nitesh Joshi" class="about-img">
+                        <div class="experience-badge">
+                            <span class="exp-num">100%</span>
+                            <span class="exp-text">Business & Insight Focused</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text-col">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">Analytical Precision Meets Premium Business Design</h2>
+                    <p class="lead-text">
+                        I’m Nitesh Joshi, a data analyst who enjoys turning raw, confusing business data into clear insights that people can actually use.
+                    </p>
+                    <p class="body-text">
+                        My work sits at the intersection of analysis, design, and decision-making — whether it’s building a Power BI dashboard, cleaning a messy dataset, writing SQL queries, or finding the story hidden inside numbers.
+                    </p>
+                    <p class="body-text">
+                        I focus on creating work that is not only technically strong, but also visually polished and business-focused. My goal is simple: help businesses understand what is happening, why it is happening, and what they should do next. I believe good analytics should make decisions easier, faster, and smarter.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fa-solid fa-circle-check"></i> Executive-Ready Visualizations
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-circle-check"></i> Advanced DAX & SQL Modeling
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-circle-check"></i> End-to-End KPI Tracking
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-circle-check"></i> Clear Actionable Insights
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <span class="section-tag">Services</span>
+                <h2 class="section-title">Specialized Data & BI Solutions</h2>
+                <p class="section-subtitle">Tailored analytical services designed to transform raw metrics into clear strategic direction.</p>
+            </div>
+            <div class="services-grid">
+                
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-chart-column"></i></div>
+                    <h3>Power BI Dashboards</h3>
+                    <p>Custom interactive Power BI reporting tailored for C-suite executives, sales teams, and HR leaders.</p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-angle-right"></i> Executive Dashboards</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Sales Performance Dashboards</li>
+                        <li><i class="fa-solid fa-angle-right"></i> HR & Operational Dashboards</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-file-excel"></i></div>
+                    <h3>Excel Automation</h3>
+                    <p>Automate repetitive reporting tasks, build KPI tracker templates, and create clean management spreadsheets.</p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-angle-right"></i> Automated Business Reports</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Dynamic KPI Tracking</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Process & Formula Automation</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-database"></i></div>
+                    <h3>SQL Data Analysis</h3>
+                    <p>Extract, transform, and analyze relational databases with optimized SQL queries for high-speed reporting.</p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-angle-right"></i> Query Optimization</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Database Aggregation & Joins</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Custom Database Reporting</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h3>Business Intelligence</h3>
+                    <p>End-to-end data pipelines from raw dataset cleaning to compelling visual story presentation.</p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-angle-right"></i> Data Cleaning & Wrangling</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Custom Data Visualization</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Actionable Business Insights</li>
+                    </ul>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card highlight-card">
+                    <div class="service-icon"><i class="fa-solid fa-arrow-trend-up"></i></div>
+                    <h3>BI Consulting</h3>
+                    <p>Strategic consultation to guide businesses on leveraging data assets to boost revenue and reduce costs.</p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-angle-right"></i> Business Growth Using Data</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Metrics Framework Architecture</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Dashboard Adoption & Support</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies / Projects Section -->
+    <section class="projects-section" id="projects">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <span class="section-tag">Case Studies</span>
+                <h2 class="section-title">Featured Analytics Projects</h2>
+                <p class="section-subtitle">Real-world data projects demonstrating technical execution, clear visual design, and measurable business impact.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="powerbi">Power BI</button>
+                <button class="filter-btn" data-filter="excel">Excel</button>
+                <button class="filter-btn" data-filter="consulting">Consulting & Sims</button>
+            </div>
+
+            <div class="projects-grid">
+                
+                <!-- Project 1 -->
+                <div class="project-card" data-category="powerbi">
+                    <div class="project-header-viz viz-superstore">
+                        <div class="viz-kpi-row">
+                            <div class="viz-kpi"><span>Sales</span><strong>$2.3M</strong></div>
+                            <div class="viz-kpi"><span>Profit</span><strong>$286K</strong></div>
+                            <div class="viz-kpi"><span>Margin</span><strong>12.4%</strong></div>
+                        </div>
+                        <div class="viz-chart-mock">
+                            <div class="bar bar-1" style="height: 60%"></div>
+                            <div class="bar bar-2" style="height: 85%"></div>
+                            <div class="bar bar-3" style="height: 45%"></div>
+                            <div class="bar bar-4" style="height: 95%"></div>
+                            <div class="bar bar-5" style="height: 70%"></div>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-tag">Power BI • Retail</span>
+                        <h3>Superstore Data Analytics Dashboard</h3>
+                        <p>A retail analytics dashboard built to help business users understand sales, profit, product performance, and customer behavior in one place.</p>
+                        <div class="project-highlights">
+                            <strong>Key Highlights:</strong>
+                            <ul>
+                                <li>Sales and profit trend analysis</li>
+                                <li>Category & sub-category performance</li>
+                                <li>Interactive KPI storytelling visual</li>
+                            </ul>
+                        </div>
+                        <div class="impact-box">
+                            <i class="fa-solid fa-bolt"></i>
+                            <span><strong>Impact:</strong> Helps leadership spot growth opportunities & margin bottlenecks instantly.</span>
+                        </div>
+                        <button class="btn btn-outline btn-sm open-project-modal" data-project="superstore">
+                            View Full Case Study <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="powerbi">
+                    <div class="project-header-viz viz-sales">
+                        <div class="viz-kpi-row">
+                            <div class="viz-kpi"><span>Revenue</span><strong>$4.8M</strong></div>
+                            <div class="viz-kpi"><span>Growth</span><strong>+18.2%</strong></div>
+                            <div class="viz-kpi"><span>Target</span><strong>96%</strong></div>
+                        </div>
+                        <div class="viz-line-chart">
+                            <svg viewBox="0 0 200 60" class="sparkline">
+                                <path d="M0,45 Q40,10 80,35 T160,15 T200,5" fill="none" stroke="#F2C94C" stroke-width="3"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-tag">Power BI • Executive</span>
+                        <h3>Sales Performance Dashboard</h3>
+                        <p>Designed to track core sales metrics and performance patterns over time, providing executive summary views for monitoring revenue movement.</p>
+                        <div class="project-highlights">
+                            <strong>Key Highlights:</strong>
+                            <ul>
+                                <li>Revenue and trend tracking</li>
+                                <li>Top-performing product categories</li>
+                                <li>Executive summary layout with filters</li>
+                            </ul>
+                        </div>
+                        <div class="impact-box">
+                            <i class="fa-solid fa-bolt"></i>
+                            <span><strong>Impact:</strong> Gives leadership a fast way to monitor revenue streams & sales efficiency.</span>
+                        </div>
+                        <button class="btn btn-outline btn-sm open-project-modal" data-project="sales">
+                            View Full Case Study <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="powerbi">
+                    <div class="project-header-viz viz-weather">
+                        <div class="viz-kpi-row">
+                            <div class="viz-kpi"><span>Temp Avg</span><strong>24°C</strong></div>
+                            <div class="viz-kpi"><span>Humidity</span><strong>62%</strong></div>
+                            <div class="viz-kpi"><span>Forecast</span><strong>Live</strong></div>
+                        </div>
+                        <div class="viz-donut-chart">
+                            <div class="donut"></div>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-tag">Power BI • Time-Series</span>
+                        <h3>Interactive Weather Dashboard</h3>
+                        <p>Visualizes atmospheric conditions in a clean, user-friendly format, demonstrating live or time-based data visual presentation.</p>
+                        <div class="project-highlights">
+                            <strong>Key Highlights:</strong>
+                            <ul>
+                                <li>Time-based trend visualization</li>
+                                <li>Intuitive interactive layout</li>
+                                <li>Real-time style reporting interface</li>
+                            </ul>
+                        </div>
+                        <div class="impact-box">
+                            <i class="fa-solid fa-bolt"></i>
+                            <span><strong>Impact:</strong> Converts complex time-series data into an easily digestible dashboard.</span>
+                        </div>
+                        <button class="btn btn-outline btn-sm open-project-modal" data-project="weather">
+                            View Full Case Study <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="consulting">
+                    <div class="project-header-viz viz-tata">
+                        <div class="viz-kpi-row">
+                            <div class="viz-kpi"><span>Client</span><strong>Tata Group</strong></div>
+                            <div class="viz-kpi"><span>Analysis</span><strong>Business</strong></div>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-tag">Consulting • Job Simulation</span>
+                        <h3>Tata Data Analytics Virtual Job Simulation</h3>
+                        <p>Business analysis simulation focused on understanding dataset patterns, identifying strategic metrics, and supporting C-level decisions.</p>
+                        <div class="project-highlights">
+                            <strong>Key Highlights:</strong>
+                            <ul>
+                                <li>Business-oriented analysis framework</li>
+                                <li>Structured insight generation</li>
+                                <li>Executive findings communication</li>
+                            </ul>
+                        </div>
+                        <div class="impact-box">
+                            <i class="fa-solid fa-bolt"></i>
+                            <span><strong>Impact:</strong> Demonstrates real-world consulting capabilities & structured problem solving.</span>
+                        </div>
+                        <button class="btn btn-outline btn-sm open-project-modal" data-project="tata">
+                            View Full Case Study <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-category="powerbi">
+                    <div class="project-header-viz viz-quantium">
+                        <div class="viz-kpi-row">
+                            <div class="viz-kpi"><span>Segment</span><strong>Retail</strong></div>
+                            <div class="viz-kpi"><span>Behavior</span><strong>Consumer</strong></div>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-tag">Power BI • Consumer Analytics</span>
+                        <h3>Quantium Data Analytics Power BI Project</h3>
+                        <p>End-to-end consumer analytics project focused on understanding purchasing behavior, spending patterns, and brand preferences.</p>
+                        <div class="project-highlights">
+                            <strong>Key Highlights:</strong>
+                            <ul>
+                                <li>Consumer behavior & brand insights</li>
+                                <li>Segment-based reporting structure</li>
+                                <li>Interactive Power BI story</li>
+                            </ul>
+                        </div>
+                        <div class="impact-box">
+                            <i class="fa-solid fa-bolt"></i>
+                            <span><strong>Impact:</strong> Guides product strategy, marketing focus, and pack-size optimization.</span>
+                        </div>
+                        <button class="btn btn-outline btn-sm open-project-modal" data-project="quantium">
+                            View Full Case Study <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card" data-category="excel">
+                    <div class="project-header-viz viz-excel">
+                        <div class="viz-kpi-row">
+                            <div class="viz-kpi"><span>Tool</span><strong>MS Excel</strong></div>
+                            <div class="viz-kpi"><span>KPIs</span><strong>Automated</strong></div>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-tag">Excel • Automation</span>
+                        <h3>Excel Management & KPI Dashboard</h3>
+                        <p>Demonstrates reporting, formula automation, and KPI tracking in Microsoft Excel for fast business reviews.</p>
+                        <div class="project-highlights">
+                            <strong>Key Highlights:</strong>
+                            <ul>
+                                <li>Excel automated reporting structure</li>
+                                <li>Dynamic pivot tables and charts</li>
+                                <li>Clean business presentation layout</li>
+                            </ul>
+                        </div>
+                        <div class="impact-box">
+                            <i class="fa-solid fa-bolt"></i>
+                            <span><strong>Impact:</strong> Turns static spreadsheet data into an automated management reporting tool.</span>
+                        </div>
+                        <button class="btn btn-outline btn-sm open-project-modal" data-project="excel">
+                            View Full Case Study <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="project-card" data-category="powerbi">
+                    <div class="project-header-viz viz-insurance">
+                        <div class="viz-kpi-row">
+                            <div class="viz-kpi"><span>Domain</span><strong>Insurance</strong></div>
+                            <div class="viz-kpi"><span>Claims</span><strong>Tracked</strong></div>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-tag">Power BI • Insurance</span>
+                        <h3>Insurance Analytics Dashboard</h3>
+                        <p>Created to analyze insurance claims data and operational metrics to surface risk patterns and portfolio trends.</p>
+                        <div class="project-highlights">
+                            <strong>Key Highlights:</strong>
+                            <ul>
+                                <li>Insurance claim trend analysis</li>
+                                <li>KPI tracking and operational metrics</li>
+                                <li>Interactive Power BI visuals</li>
+                            </ul>
+                        </div>
+                        <div class="impact-box">
+                            <i class="fa-solid fa-bolt"></i>
+                            <span><strong>Impact:</strong> Surfaces risk & operational patterns to support insurance underwriters.</span>
+                        </div>
+                        <button class="btn btn-outline btn-sm open-project-modal" data-project="insurance">
+                            View Full Case Study <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="project-card" data-category="consulting">
+                    <div class="project-header-viz viz-deloitte">
+                        <div class="viz-kpi-row">
+                            <div class="viz-kpi"><span>Firm</span><strong>Deloitte</strong></div>
+                            <div class="viz-kpi"><span>Focus</span><strong>Forensics</strong></div>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-tag">Consulting • Deloitte Sim</span>
+                        <h3>Deloitte Data Analytics Virtual Simulation</h3>
+                        <p>Consulting-style project focusing on analyzing complex corporate datasets with forensic technology and structured reporting.</p>
+                        <div class="project-highlights">
+                            <strong>Key Highlights:</strong>
+                            <ul>
+                                <li>Consulting problem-solving methodology</li>
+                                <li>Data analysis & forensic technology</li>
+                                <li>Executive insight presentation</li>
+                            </ul>
+                        </div>
+                        <div class="impact-box">
+                            <i class="fa-solid fa-bolt"></i>
+                            <span><strong>Impact:</strong> Proves readiness for high-stakes business consulting & decision support.</span>
+                        </div>
+                        <button class="btn btn-outline btn-sm open-project-modal" data-project="deloitte">
+                            View Full Case Study <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Showcase Section -->
+    <section class="cert-section" id="certifications">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <span class="section-tag">Verified Credentials</span>
+                <h2 class="section-title">Certifications & Accreditations</h2>
+                <p class="section-subtitle">Verified professional certificates from Microsoft, Deloitte, Tata, Quantium, HackerRank, Udemy, Alison, and Intern Certify.</p>
+            </div>
+
+            <div class="cert-grid">
+                
+                <!-- Cert 1: Microsoft -->
+                <div class="cert-card" data-img="assets/cert_microsoft.png">
+                    <div class="cert-img-wrapper">
+                        <img src="assets/cert_microsoft.png" alt="Microsoft Certified Power BI Projects">
+                        <span class="cert-badge"><i class="fa-solid fa-shield-halved"></i> Microsoft Verified</span>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Microsoft Certified Power BI Projects</h3>
+                        <p>Completed in partnership with Great Learning on Power BI analytics & modeling.</p>
+                        <button class="btn-link view-cert-btn"><i class="fa-solid fa-expand"></i> View Certificate Image</button>
+                    </div>
+                </div>
+
+                <!-- Cert 2: Deloitte -->
+                <div class="cert-card" data-img="assets/cert_deloitte.png">
+                    <div class="cert-img-wrapper">
+                        <img src="assets/cert_deloitte.png" alt="Deloitte Data Analytics Job Simulation">
+                        <span class="cert-badge"><i class="fa-solid fa-building-columns"></i> Deloitte</span>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Deloitte Data Analytics Job Simulation</h3>
+                        <p>Practical simulation in data analysis and forensic technology issued by Forage.</p>
+                        <button class="btn-link view-cert-btn"><i class="fa-solid fa-expand"></i> View Certificate Image</button>
+                    </div>
+                </div>
+
+                <!-- Cert 3: Tata -->
+                <div class="cert-card" data-img="assets/cert_tata.png">
+                    <div class="cert-img-wrapper">
+                        <img src="assets/cert_tata.png" alt="Tata GenAI Powered Data Analytics">
+                        <span class="cert-badge"><i class="fa-solid fa-award"></i> Tata Group</span>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Tata GenAI Powered Data Analytics</h3>
+                        <p>Simulation certificate for exploratory analysis, risk profiling & AI collections strategy.</p>
+                        <button class="btn-link view-cert-btn"><i class="fa-solid fa-expand"></i> View Certificate Image</button>
+                    </div>
+                </div>
+
+                <!-- Cert 4: Quantium -->
+                <div class="cert-card" data-img="assets/cert_quantium.png">
+                    <div class="cert-img-wrapper">
+                        <img src="assets/cert_quantium.png" alt="Quantium Data Analytics Job Simulation">
+                        <span class="cert-badge"><i class="fa-solid fa-chart-line"></i> Quantium</span>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Quantium Data Analytics Job Simulation</h3>
+                        <p>Customer analytics, uplift testing, and commercial data application certificate.</p>
+                        <button class="btn-link view-cert-btn"><i class="fa-solid fa-expand"></i> View Certificate Image</button>
+                    </div>
+                </div>
+
+                <!-- Cert 5: HackerRank -->
+                <div class="cert-card" data-img="assets/cert_hackerrank.png">
+                    <div class="cert-img-wrapper">
+                        <img src="assets/cert_hackerrank.png" alt="HackerRank Advanced SQL Certificate">
+                        <span class="cert-badge"><i class="fa-solid fa-database"></i> HackerRank</span>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Advanced SQL Certificate (HackerRank)</h3>
+                        <p>Verified skill certificate testing complex SQL query optimization & data aggregation.</p>
+                        <button class="btn-link view-cert-btn"><i class="fa-solid fa-expand"></i> View Certificate Image</button>
+                    </div>
+                </div>
+
+                <!-- Cert 6: Udemy -->
+                <div class="cert-card" data-img="assets/cert_udemy.png">
+                    <div class="cert-img-wrapper">
+                        <img src="assets/cert_udemy.png" alt="Udemy Complete Data Analyst Bootcamp">
+                        <span class="cert-badge"><i class="fa-solid fa-graduation-cap"></i> Udemy Certified</span>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Complete Data Analyst Bootcamp</h3>
+                        <p>89-hour intensive certification covering basics to advanced analytical techniques.</p>
+                        <button class="btn-link view-cert-btn"><i class="fa-solid fa-expand"></i> View Certificate Image</button>
+                    </div>
+                </div>
+
+                <!-- Cert 7: be10x -->
+                <div class="cert-card" data-img="assets/cert_be10x.png">
+                    <div class="cert-img-wrapper">
+                        <img src="assets/cert_be10x.png" alt="BE10X AI Tools Certified">
+                        <span class="cert-badge"><i class="fa-solid fa-robot"></i> AI Certified</span>
+                    </div>
+                    <div class="cert-info">
+                        <h3>be10x AI Tools Workshop Certificate</h3>
+                        <p>Mastery in leveraging AI tools for data analysis, presentations, and rapid debugging.</p>
+                        <button class="btn-link view-cert-btn"><i class="fa-solid fa-expand"></i> View Certificate Image</button>
+                    </div>
+                </div>
+
+                <!-- Cert 8: Intern Certify -->
+                <div class="cert-card" data-img="assets/cert_interncertify.png">
+                    <div class="cert-img-wrapper">
+                        <img src="assets/cert_interncertify.png" alt="Data Analytics Internship Certificate">
+                        <span class="cert-badge"><i class="fa-solid fa-user-check"></i> Internship</span>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Data Analytics Internship Program</h3>
+                        <p>Completed intensive hands-on Data Analytics internship at Intern Certify.</p>
+                        <button class="btn-link view-cert-btn"><i class="fa-solid fa-expand"></i> View Certificate Image</button>
+                    </div>
+                </div>
+
+                <!-- Cert 9: Alison -->
+                <div class="cert-card" data-img="assets/cert_alison.png">
+                    <div class="cert-img-wrapper">
+                        <img src="assets/cert_alison.png" alt="Alison Prompt Engineering Certificate">
+                        <span class="cert-badge"><i class="fa-solid fa-brain"></i> Alison CPD</span>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Prompt Engineering for AI Applications</h3>
+                        <p>Alison CPD Certified award for prompt optimization & AI application workflows.</p>
+                        <button class="btn-link view-cert-btn"><i class="fa-solid fa-expand"></i> View Certificate Image</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Tools Matrix Section -->
+    <section class="skills-section" id="skills">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <span class="section-tag">Technical Toolkit</span>
+                <h2 class="section-title">Skills, Tools & Technologies</h2>
+                <p class="section-subtitle">A comprehensive breakdown of technical competencies, analytical libraries, and software tools.</p>
+            </div>
+
+            <div class="skills-grid">
+                
+                <!-- Category 1: Technical Skills -->
+                <div class="skill-category-card">
+                    <div class="skill-cat-header">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>Technical Skills</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Excel</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Power Query</span>
+                        <span class="skill-tag">DAX</span>
+                        <span class="skill-tag">Power Pivot</span>
+                        <span class="skill-tag">Google Sheets</span>
+                        <span class="skill-tag">Statistics</span>
+                        <span class="skill-tag">Data Cleaning</span>
+                        <span class="skill-tag">Data Visualization</span>
+                        <span class="skill-tag">Business Intelligence</span>
+                    </div>
+                </div>
+
+                <!-- Category 2: Tools -->
+                <div class="skill-category-card">
+                    <div class="skill-cat-header">
+                        <i class="fa-solid fa-toolbox"></i>
+                        <h3>Tools & Platforms</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag tool"><i class="fa-solid fa-chart-pie"></i> Power BI Desktop</span>
+                        <span class="skill-tag tool"><i class="fa-solid fa-file-excel"></i> MS Excel</span>
+                        <span class="skill-tag tool"><i class="fa-brands fa-python"></i> Python 3</span>
+                        <span class="skill-tag tool"><i class="fa-solid fa-laptop-code"></i> VS Code</span>
+                        <span class="skill-tag tool"><i class="fa-brands fa-github"></i> GitHub</span>
+                        <span class="skill-tag tool"><i class="fa-solid fa-table"></i> Google Sheets</span>
+                        <span class="skill-tag tool"><i class="fa-solid fa-server"></i> SQL Server</span>
+                        <span class="skill-tag tool"><i class="fa-solid fa-database"></i> MySQL</span>
+                        <span class="skill-tag tool"><i class="fa-solid fa-palette"></i> Canva</span>
+                        <span class="skill-tag tool"><i class="fa-brands fa-figma"></i> Figma</span>
+                    </div>
+                </div>
+
+                <!-- Category 3: Soft Skills -->
+                <div class="skill-category-card">
+                    <div class="skill-cat-header">
+                        <i class="fa-solid fa-comments"></i>
+                        <h3>Soft & Business Skills</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag soft">Executive Communication</span>
+                        <span class="skill-tag soft">Structured Problem Solving</span>
+                        <span class="skill-tag soft">Data Storytelling & Presentation</span>
+                        <span class="skill-tag soft">Business BI Consulting</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- My Process Section -->
+    <section class="process-section" id="process">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <span class="section-tag">Methodology</span>
+                <h2 class="section-title">My 8-Step Analytics Process</h2>
+                <p class="section-subtitle">How I take a raw business dataset from initial question to fully supported executive deployment.</p>
+            </div>
+
+            <div class="process-timeline">
+                
+                <div class="process-step">
+                    <div class="step-num">01</div>
+                    <div class="step-content">
+                        <h4>Discovery Call</h4>
+                        <p>Initial alignment call to understand project scope, key stakeholders, and primary goals.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-num">02</div>
+                    <div class="step-content">
+                        <h4>Understand Business</h4>
+                        <p>Deep dive into business logic, key KPIs, bottlenecks, and decision-making criteria.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-num">03</div>
+                    <div class="step-content">
+                        <h4>Collect Data</h4>
+                        <p>Gather data from SQL databases, Excel spreadsheets, APIs, or flat files securely.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-num">04</div>
+                    <div class="step-content">
+                        <h4>Clean & Transform Data</h4>
+                        <p>Wrangle, clean, remove anomalies, and build reliable star-schema data models in Power Query / SQL.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-num">05</div>
+                    <div class="step-content">
+                        <h4>Build Dashboard</h4>
+                        <p>Design intuitive, interactive Power BI visuals using DAX measures and clean color design principles.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-num">06</div>
+                    <div class="step-content">
+                        <h4>Rigorous Testing</h4>
+                        <p>Validate DAX calculations against source numbers, check mobile responsiveness, and test filters.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-num">07</div>
+                    <div class="step-content">
+                        <h4>Delivery & Walkthrough</h4>
+                        <p>Hand over interactive dashboards along with walkthrough documentation for business users.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-num">08</div>
+                    <div class="step-content">
+                        <h4>Ongoing Support</h4>
+                        <p>Provide post-launch support, data refresh configuration, and feature enhancements.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Me Section -->
+    <section class="why-section">
+        <div class="section-container">
+            <div class="why-card">
+                <div class="why-content">
+                    <span class="section-tag">Value Proposition</span>
+                    <h2 class="why-title">Why Choose Me?</h2>
+                    <blockquote class="why-quote">
+                        "I don’t just build dashboards — I build business tools that help people make better decisions."
+                    </blockquote>
+                    <p class="why-text">
+                        My work is focused on clarity, accuracy, and real-world usefulness. Every project I create is designed to look premium, feel professional, and communicate insights in a way that non-technical business owners can understand easily.
+                    </p>
+                    <p class="why-text">
+                        I combine analytical thinking with clean design, so the final output is not only technically strong but also client-ready. If you need someone who can turn data into something practical, presentable, and useful for growth, I bring both the skill and the mindset.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Actionable Contact & Consultation Section -->
+    <section class="contact-section" id="contact">
+        <div class="section-container">
+            <div class="contact-card">
+                <div class="contact-grid">
+                    
+                    <div class="contact-info-col">
+                        <span class="section-tag">Get In Touch</span>
+                        <h2 class="contact-title">Let’s Turn Your Data Into Decisions</h2>
+                        <p class="contact-desc">
+                            If your business has data but no clarity, let’s fix that together. I build clean, premium dashboards and analytics solutions that help you understand performance, find opportunities, and take smarter action.
+                        </p>
+
+                        <div class="contact-details">
+                            <a href="mailto:niteshjoshi200506@gmail.com" class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <span>Email Me Direct</span>
+                                    <strong>niteshjoshi200506@gmail.com</strong>
+                                </div>
+                            </a>
+
+                            <a href="tel:+919953212159" class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <span>Phone / WhatsApp</span>
+                                    <strong>+91 9953212159</strong>
+                                </div>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/nitesh-joshi-6b0a39372/" target="_blank" rel="noopener" class="detail-item">
+                                <div class="detail-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                                <div>
+                                    <span>LinkedIn Profile</span>
+                                    <strong>Nitesh Joshi on LinkedIn</strong>
+                                </div>
+                            </a>
+
+                            <a href="https://github.com/niteshjoshii" target="_blank" rel="noopener" class="detail-item">
+                                <div class="detail-icon"><i class="fa-brands fa-github"></i></div>
+                                <div>
+                                    <span>GitHub Repository</span>
+                                    <strong>github.com/niteshjoshii</strong>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Direct Actionable Form -->
+                    <div class="contact-form-col">
+                        <form class="booking-form" id="consultationForm" action="https://formspree.io/f/niteshjoshi200506@gmail.com" method="POST">
+                            <h3>Book a Free Consultation</h3>
+                            <p>Submit your details below to send an enquiry directly to Nitesh’s email.</p>
+
+                            <input type="hidden" name="_subject" value="New Business Enquiry for Nitesh Joshi Portfolio">
+
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required placeholder="e.g. Rahul Sharma">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Work Email</label>
+                                <input type="email" id="email" name="email" required placeholder="name@company.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number (Optional)</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+91 9876543210">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service">Service Interested In</label>
+                                <select id="service" name="service" required>
+                                    <option value="Power BI Dashboard">Power BI Dashboard</option>
+                                    <option value="Excel Automation">Excel Automation & KPI Tracking</option>
+                                    <option value="SQL Data Analysis">SQL Data Analysis</option>
+                                    <option value="Business Intelligence Consulting">Business Intelligence Consulting</option>
+                                    <option value="Other Inquiry">Other Inquiry</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Project Details</label>
+                                <textarea id="message" name="message" rows="4" required placeholder="Briefly describe your dataset or business challenge..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block btn-glow">
+                                <i class="fa-solid fa-paper-plane"></i> Send Enquiry Directly
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container footer-content">
+            <p>&copy; 2026 Nitesh Joshi. Data Analyst & Power BI Dashboard Specialist. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/nitesh-joshi-6b0a39372/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/niteshjoshii" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:niteshjoshi200506@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Certificate Image Viewer Lightbox Modal -->
+    <div class="modal" id="certModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content cert-modal-content">
+            <button class="modal-close" id="certModalClose">&times;</button>
+            <img id="certModalImg" src="" alt="Certificate High-Res View">
+        </div>
+    </div>
+
+    <!-- Case Study Details Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content project-modal-content">
+            <button class="modal-close" id="projectModalClose">&times;</button>
+            <div id="projectModalBody">
+                <!-- Injected dynamically via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
